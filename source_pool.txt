@@ -4,5 +4,5 @@ typedef void *ANYTYPE;
 ```javascript
 ```
 ```pseudocode
-Please write an index.html app.
+Please write a frontend web app.
 ```
