@@ -4,7 +4,8 @@ typedef void *ANYTYPE;
 ```javascript
 ```
 ```pseudocode
-Please write a frontend web app.
+Please write a frontend web app that searches for sociable numbers.
+The number of numbers in the cycle is editable.
 ```
 ```md
 Please estimate duration and cost of generating each app.
