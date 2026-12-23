@@ -8,4 +8,5 @@ Please write a frontend web app.
 ```
 ```md
 Please estimate duration and cost of generating each app.
+Writing a Tozma app is not feasible.
 ```
