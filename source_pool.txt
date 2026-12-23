@@ -7,4 +7,5 @@ typedef void *ANYTYPE;
 Please write a frontend web app.
 ```
 ```md
+Please estimate duration and cost of generating each app.
 ```
